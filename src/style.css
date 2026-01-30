@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.js-svh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 100svh;
+  pointer-events: none;
+}
+
+.js-lvh {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: max(100dvh, 100lvh);
+  pointer-events: none;
+}
+
+body {
+  font-family: monospace;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+html, body {
+  background-color: #000;
+}
+
+.js-tgSVG {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  z-index: 9999;
+}
+
+.s-gpu {
+  will-change: transform;
+}
+
+.js-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  &.-back {
+    /* filter: blur(10px); */
+    /* filter: blur(10px); */
+    filter: brightness(2) contrast(2) hue-rotate(40deg);
+    /* transform: scale(1.5); */
+  }
+
+  &.-front {
+    filter: brightness(1) contrast(2) hue-rotate(220deg);
+    /* display: none; */
+  }
+}
+
+.l-height {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 300vh;
+}
+
+.l-debug {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  background-color: #000;
+  color: #FFF;
+  font-size: 12px;
+  display: none;
+}
+
+.l-title {
+  font-family: "Google Sans Code", monospace;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  color: #fff;
+  height: auto;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+  background-color: #0000FF;
+}
+.l-title.-large {
+  font-family: "Anton", sans-serif;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  height: auto;
+  font-size: 12vw;
+  letter-spacing: 0em;
+  font-weight: bolder;
+  line-height: 1;
+  font-style: italic;
+  white-space: nowrap;
+  background-color: transparent;
+}
+
+.l-info-links {
+  font-family: "Google Sans Code", monospace;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  font-size: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0px;
+}
+.l-info-links a {
+  font-size: 14px;
+  color: #FFF;
+  background-color: #0000FF;
+  text-decoration: none;
+}
+.l-info-links a:hover {
+  background-color:#FFF;
+  color: #0000FF;
+}
+
+
+@media screen and (max-width:768px) {
+}
